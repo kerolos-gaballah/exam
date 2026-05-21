@@ -1,0 +1,7 @@
+C:\Users\elmohands\Desktop\Assighment\server\server\bin\Debug\server.exe.config
+C:\Users\elmohands\Desktop\Assighment\server\server\bin\Debug\server.exe
+C:\Users\elmohands\Desktop\Assighment\server\server\bin\Debug\server.pdb
+C:\Users\elmohands\Desktop\Assighment\server\server\obj\Debug\server.csproj.AssemblyReference.cache
+C:\Users\elmohands\Desktop\Assighment\server\server\obj\Debug\server.csproj.CoreCompileInputs.cache
+C:\Users\elmohands\Desktop\Assighment\server\server\obj\Debug\server.exe
+C:\Users\elmohands\Desktop\Assighment\server\server\obj\Debug\server.pdb
